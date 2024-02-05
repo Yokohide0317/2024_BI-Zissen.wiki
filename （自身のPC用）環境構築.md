@@ -6,8 +6,8 @@
 ただし、どちらもUNIX環境（`Mac OS` もしくは `Linux`）を想定しています。（M1 プロセッサーのMacを含む）<br>
 Windowsを使用している方は、`WSL2`をWindows上にインストールすることで、同様のコマンドを使用できます。
 
-# Windowsを使用している方
-※ `Mac`、`Linux`を使用している方はスキップしてください。
+<details>
+<summary>Windowsを使用している方 ※ `Mac`、`Linux`を使用している方はスキップしてください。</summary>
 
 - WSL2のインストールを行います。Windowsのバージョンに合わせて、以下を参考にインストールしてください。
 
@@ -16,6 +16,7 @@ Windowsを使用している方は、`WSL2`をWindows上にインストールす
 | Windows10 | [https://www.kagoya.jp/howto/it-glossary/develop/wsl2_linux/](https://www.kagoya.jp/howto/it-glossary/develop/wsl2_linux/) |
 | Windows11 | [https://chigusa-web.com/blog/wsl2-win11/](https://chigusa-web.com/blog/wsl2-win11/) |
 
+</details>
 
 # Dockerによる構築
 
@@ -46,8 +47,11 @@ brew install docker
 # Pull
 docker pull quay.io/qiime2/amplicon:2023.9
 
-# 環境へ入る
-docker run -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 qiime
+# Qiimeの動作確認。20行くらいの文字が出てきたらOK。`command not found`などになったら失敗。
+docker run -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 qiime --help
+
+# 環境に入って作業する場合
+docker run -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 /bin/bash
 
 # (optional) Jupyerlab環境で行う場合 (必要な場合、--ip 0.0.0.0 )
 ## http://localhost:8888 にアクセスする。
@@ -83,6 +87,9 @@ conda env create -n qiime2-amplicon-2023.9 --file qiime2-amplicon-2023.9-py38-li
 
 # 環境に入る
 conda activate qiime2-amplicon-2023.9
+
+# Qiimeの動作確認。20行くらいの文字が出てきたらOK。`command not found`になったら失敗。
+qiime --help
 
 # (optional) Jupyerlab環境で行う場合 (必要な場合、--ip 0.0.0.0 )
 ## JupyterLabのインストール（初回のみ）
