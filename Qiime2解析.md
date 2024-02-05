@@ -79,6 +79,7 @@ qiime cutadapt trim-paired \
     --i-demultiplexed-sequences ../01_data-import/demux-paired-end.qza \
     --p-front-f ${FWD} --p-front-r ${REV} --p-adapter-f ${REVRC} --p-adapter-r ${FWDRC} \
     --p-times 10 --p-match-read-wildcards --p-match-adapter-wildcards --p-minimum-length 100 \
+    --p-cores 3 \
     --p-discard-untrimmed --o-trimmed-sequences trimmed-seqs.qza
 
 # 結果を可視化用ファイルへ変換
