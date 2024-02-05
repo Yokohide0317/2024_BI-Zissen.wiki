@@ -79,8 +79,8 @@ qiime cutadapt trim-paired \
     --i-demultiplexed-sequences ../01_data-import/demux-paired-end.qza \
     --p-front-f ${FWD} --p-front-r ${REV} --p-adapter-f ${REVRC} --p-adapter-r ${FWDRC} \
     --p-times 10 --p-match-read-wildcards --p-match-adapter-wildcards --p-minimum-length 100 \
-    --p-cores 3 \
-    --p-discard-untrimmed --o-trimmed-sequences trimmed-seqs.qza
+    --p-discard-untrimmed --o-trimmed-sequences trimmed-seqs.qza \
+    --p-cores 3
 
 # 結果を可視化用ファイルへ変換
 qiime demux summarize --i-data trimmed-seqs.qza --o-visualization trimmed-seqs.qzv
@@ -105,11 +105,11 @@ cd 03_denoise
 ## `--p-n-threads` の数字は、並列処理でつかうコア数。
 qiime dada2 denoise-paired \
     --i-demultiplexed-seqs ../02_adapter/trimmed-seqs.qza \
-    --p-trunc-len-f fff --p-trunc-len-r rrr \
     --o-table table-dada2.qza \
     --o-representative-sequences rep-seqs-dada2.qza \
     --o-denoising-stats stats-dada2.qza \
-    --p-n-threads 3
+    --p-n-threads 3 \
+    --p-trunc-len-f fff --p-trunc-len-r rrr
 
 # 結果を可視化用ファイルに変換
 qiime metadata tabulate --m-input-file stats-dada2.qza --o-visualization stats-dada2.qzv \
