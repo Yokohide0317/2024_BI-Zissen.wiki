@@ -112,8 +112,8 @@ qiime dada2 denoise-paired \
     --p-trunc-len-f fff --p-trunc-len-r rrr
 
 # 結果を可視化用ファイルに変換
-qiime metadata tabulate --m-input-file stats-dada2.qza --o-visualization stats-dada2.qzv \
-    qiime feature-table summarize --i-table table-dada2.qza --o-visualization table-dada2.qzv \
+qiime metadata tabulate --m-input-file stats-dada2.qza --o-visualization stats-dada2.qzv; \
+    qiime feature-table summarize --i-table table-dada2.qza --o-visualization table-dada2.qzv; \
     qiime feature-table tabulate-seqs --i-data rep-seqs-dada2.qza --o-visualization rep-seqs-dada2.qzv
 
 cd ../
