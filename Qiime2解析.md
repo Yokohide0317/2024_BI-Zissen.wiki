@@ -142,7 +142,7 @@ cd 04_taxonomy
 # 分類器を使い、分類。
 qiime feature-classifier classify-sklearn \
     --i-reads ../03_denoise/rep-seqs-dada2.qza \
-    --i-classifier ../silva-138-99-nb-classifier.qza \
+    --i-classifier ../silva-138-99-515-806-nb-classifier.qza \
     --o-classification taxonomy.qza \
     --p-n-jobs 3
 
