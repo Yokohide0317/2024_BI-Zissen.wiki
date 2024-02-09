@@ -1,7 +1,8 @@
 # 概要
 以下の2つの方法を解説します。
 - Docker（環境構築はとても簡単。動作重め。）
-- miniforge（環境構築は難しい。動作軽め。Pythonでの解析に繋げたい方にオススメ。）
+- miniforge（環境構築は比較的難しめ。動作軽め。Pythonでの解析に繋げたい方にオススメ。）
+<br>※個人的にはminiforgeを使っての構築をオススメします。
 
 ただし、どちらもUNIX環境（`Mac OS` もしくは `Linux`）を想定しています。（M1 プロセッサーのMacを含む）<br>
 Windowsを使用している方は、`WSL2`をWindows上にインストールすることで、同様のコマンドを使用できます。
@@ -24,8 +25,7 @@ Windowsを使用している方は、`WSL2`をWindows上にインストールす
 
 ※ `Docker Desktop`というものもあります。<br>公式からダウンロードするだけで、下と同様の導入ができ、簡単で使いやすいです。<br>
 ただし、「従業員250人以上、または年間収益1000万ドル以上の企業」での使用は有料プランへの加入が必要です。<br>
-該当しない場合、`Docker Desktop`をインストールしてください（以下の手順は不要です）。<br>（`Docker Desktop`→[https://www.docker.com/ja-jp/products/docker-desktop/](https://www.docker.com/ja-jp/products/docker-desktop/)`）<br>
-該当する場合、以下の手順で、`Docker(Docker-ce)`をダウンロードしてください。
+該当しない場合、`Docker Desktop`をインストールしてください（以下の手順は不要です）。<br>（`Docker Desktop`→[https://www.docker.com/ja-jp/products/docker-desktop/](https://www.docker.com/ja-jp/products/docker-desktop/)）<br>該当する場合、以下の手順で、`Docker(Docker-ce)`をダウンロードしてください。
 
 ### WSL(Windows) or Linuxの場合
 [https://kinsta.com/jp/blog/install-docker-ubuntu/](https://kinsta.com/jp/blog/install-docker-ubuntu/)
