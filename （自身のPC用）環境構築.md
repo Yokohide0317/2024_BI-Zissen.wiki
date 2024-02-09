@@ -50,12 +50,6 @@ docker pull quay.io/qiime2/amplicon:2023.9
 # Qiimeの動作確認。20行くらいの文字が出てきたらOK。`command not found`などになったら失敗。
 docker run -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 qiime --help
 
-# 環境に入って作業する場合
-docker run -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 /bin/bash
-
-# (optional) Jupyerlab環境で行う場合 (必要な場合、--ip 0.0.0.0 )
-## http://localhost:8888 にアクセスする。
-docker run -it -p 8888:8888 -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 jupyter notebook --allow-root --port 8888 --no-ssl
 ```
 ※ M1 macでも同様のコマンドが使えると思います。もし失敗する場合、`docker run --platform=linux/amd64 -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 qiime` で行ってみてください。<br>
 それでも難しい場合はご相談ください。いくつかの代替案をご提案できるかと思います。
@@ -90,11 +84,4 @@ conda activate qiime2-amplicon-2023.9
 
 # Qiimeの動作確認。20行くらいの文字が出てきたらOK。`command not found`になったら失敗。
 qiime --help
-
-# (optional) Jupyerlab環境で行う場合 (必要な場合、--ip 0.0.0.0 )
-## JupyterLabのインストール（初回のみ）
-conda install -y -c conda-forge jupyterlab notebook
-
-## JupyterLabの起動
-jupyter lab --allow-root --port 8888 --no-ssl
 ```
