@@ -24,9 +24,12 @@
 ## FASTQファイルのアップロード
 - 左上の`フォルダ+`ボタンを押し、フォルダを作成します。名前は、`raw-data`にします。
 - `raw-data`内に、自分が使用するデータ（`.fastq.gz`ファイル達）をアップロードしてください。<br>
-※ 今回のFASTQファイルは、Paired-end形式なので、<br>
-`<SampleID>_SN_L001_R1.fastq.gz`と`<SampleID>_S1_L001_R2.fastq.gz`のセットで１サンプルです。
 - アップロードできたら、以下のコマンドを実行します。（#から始まる行は説明です。入力の必要はありません。）
+
+> [!NOTE]
+> ※ 今回のFASTQファイルは、Paired-end形式です。<br>
+> `<SampleID>_SN_L001_R1.fastq.gz`と`<SampleID>_S1_L001_R2.fastq.gz`のセットで１サンプルです。<br>
+> つまり、最低 2つのファイル をアップロードすることになります。
 
 ```bash:bash
 # 現在の場所にあるディレクトリ・ファイルの確認
@@ -121,7 +124,11 @@ qiime metadata tabulate --m-input-file stats-dada2.qza --o-visualization stats-d
 cd ../
 ```
 
-- 必要に応じて、`03_denoise/stats-dada2.qzv`、`03_denoise/table-dada2.qzv`、`03_denoise/rep-seqs-dada2.qzv`をダウンロードし、`Qiime2-View`で確認する。
+> [!TIP]
+> ここで出力される、<br>
+> `03_denoise/stats-dada2.qzv`、`03_denoise/table-dada2.qzv`、`03_denoise/rep-seqs-dada2.qzv`はそれぞれ、<br>
+> DADA2後の、リード数、各サンプルの代表配列とリード数、代表配列を示している。<br>
+> 結果に直結するので、必要に応じて`Qiime2-View`で確認する。
 
 # 4. Taxonomy
 
