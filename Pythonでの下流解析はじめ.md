@@ -6,6 +6,7 @@ Qiime2の後、発表用のグラフを描いたり、他の統計手法を使�
 「読み込み」と「簡単な可視化」を行う。
 
 ## 01. 百分率化
+[01_hyakubunritsu.ipynb](https://github.com/Yokohide0317/2024_BI-Zissen/blob/main/python/01_hyakubunritsu.ipynb)
 
 > [!WARNING]
 > `pd.read_csv("....", index_col=0)`の部分は、出力されたcsvの置き場所をしていするため、<br>
@@ -43,6 +44,6 @@ df.sum(axis=1)
 
 
 ```
-[01_hyakubunritsu.ipynb](https://github.com/Yokohide0317/2024_BI-Zissen/blob/main/python/01_hyakubunritsu.ipynb)
+
 
 ## 02. 
