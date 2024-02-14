@@ -31,7 +31,7 @@
 > `<SampleID>_SN_L001_R1.fastq.gz`と`<SampleID>_S1_L001_R2.fastq.gz`のセットで１サンプルです。<br>
 > つまり、最低 2つのファイル をアップロードすることになります。
 
-```bash:bash
+```shell
 # 現在の場所にあるディレクトリ・ファイルの確認
 ls
 
@@ -68,7 +68,7 @@ cd ../
 
 - 以下のコマンドを入力。
 
-```bash:bash
+```shell
 # 作業ディレクトリの作成・移動
 mkdir 02_adapter
 cd 02_adapter
@@ -100,7 +100,7 @@ cd ../
 # 3. DADA2
 
 - 以下のコマンドを入力。
-```bash:bash
+```shell
 
 mkdir 03_denoise
 cd 03_denoise
@@ -133,7 +133,7 @@ cd ../
 # 4. Taxonomy
 
 - 分類器のダウンロード（[https://docs.qiime2.org/2023.9/data-resources/](https://docs.qiime2.org/2023.9/data-resources/)）
-```bash:bash
+```shell
 
 # 分類器のダウンロード
 wget https://data.qiime2.org/2023.9/common/silva-138-99-515-806-nb-classifier.qza
@@ -143,7 +143,7 @@ wget https://data.qiime2.org/2023.9/common/silva-138-99-515-806-nb-classifier.qz
 
 - 以下のコマンドを実行
 
-```bash:bash
+```shell
 
 mkdir 04_taxonomy
 cd 04_taxonomy
