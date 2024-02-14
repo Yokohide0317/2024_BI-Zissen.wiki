@@ -41,7 +41,7 @@
 ※ 事前にHomebrewを導入する必要があります。<br>
 もし未導入でしたら、こちらの手順に従ってください。→[https://brew.sh/ja/](https://brew.sh/ja/)
 
-```bash:bash
+```shell
 brew install docker
 ```
 
@@ -49,7 +49,7 @@ brew install docker
 この手順に従う。
 [https://docs.qiime2.org/2023.9/install/virtual/docker/](https://docs.qiime2.org/2023.9/install/virtual/docker/)
 
-```bash:bash
+```shell
 # Pull
 docker pull quay.io/qiime2/amplicon:2023.9
 
@@ -76,7 +76,7 @@ docker run -it -v $(pwd):/data quay.io/qiime2/amplicon:2023.9 qiime --help
 > ・**M1 mac**は`arm64`ですが、**今回は`OS X - x86_64`を選択してください。**
 
 
-```bash:bash
+```shell
 
 # コピーしたリンクを貼り付け。(URLはmacの場合)
 wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-MacOSX-x86_64.sh -O Miniforge3.sh
@@ -100,7 +100,7 @@ qiime --help
 ```
 
 ### `qiime --help` の結果例
-```
+```shell
 # 以下の様な表示が出ると思います。
 $ qiime --help
 Usage: qiime [OPTIONS] COMMAND [ARGS]...
