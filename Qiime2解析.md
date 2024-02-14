@@ -22,8 +22,10 @@
 
 # 1. Import
 ## FASTQファイルのアップロード
-- 左上の`+`ボタンを押し、フォルダを作成します。名前は、`raw-data`にします。
-- `raw-data`内に、`.fastq.gz`ファイル達をアップロードしてください。
+- 左上の`フォルダ+`ボタンを押し、フォルダを作成します。名前は、`raw-data`にします。
+- `raw-data`内に、自分が使用するデータ（`.fastq.gz`ファイル達）をアップロードしてください。<br>
+※ 今回のFASTQファイルは、Paired-end形式なので、<br>
+`<SampleID>_SN_L001_R1.fastq.gz`と`<SampleID>_S1_L001_R2.fastq.gz`のセットで１サンプルです。
 - アップロードできたら、以下のコマンドを実行します。（#から始まる行は説明です。入力の必要はありません。）
 
 ```bash:bash
@@ -48,7 +50,7 @@ cd 01_data-import
 
 # Importコマンド
 ## '\'は、`Enter` を `実行` ではなく、 `改行` として認識してもらうためのもの。
-## `\`の後はスペースを入れず、Enterを押す。2行目以降の行頭のスペースは入れなくてもOK。
+## '\'の後はスペースを入れず、Enterを押す。2行目以降の行頭のスペースは入れなくてもOK。
 qiime tools import \
     --type "SampleData[PairedEndSequencesWithQuality]" \
     --input-path ../manifest.tsv \
