@@ -13,7 +13,7 @@ Qiime2の後、発表用のグラフを描いたり、他の統計手法を使�
 > ※ 今回の実習では、"./diverse-tutorial/qiime_outputs/taxa-outputs/level-3.csv" になると思います。
 
 ### pandas(pd)ライブラリの使い方の例
-```bash:bash
+```python
 # csvファイルの読み込み
 pd.read_csv("<path>/<to>/<csv>.csv")
 # ※Excelファイルを読み込む場合
