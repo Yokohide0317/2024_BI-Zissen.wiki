@@ -20,7 +20,10 @@
 - 結果の可視化・ダウンロード・確認
 
 # ローカルPC（ノートPCなど）で行う場合
-`qiime tools view`
+`qiime tools view`で直接`*.qzv`ファイルを開くことができます。<br>
+「`<ファイル>.qzv`をダウンロードし、Qiime-View ページへアップロード」のところは、<br>
+`qiime tools view <ファイル名>.qzv`に置き換えてください。
+
 
 # 1. Import
 ## FASTQファイルのアップロード
