@@ -19,6 +19,8 @@
 - taxonomyの実行（種の割当て）
 - 結果の可視化・ダウンロード・確認
 
+# ローカルPC（ノートPCなど）で行う場合
+`qiime tools view`
 
 # 1. Import
 ## FASTQファイルのアップロード
