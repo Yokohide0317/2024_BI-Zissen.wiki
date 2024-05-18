@@ -5,7 +5,7 @@
 - つまり、改行ができない。見栄えのために改行したい場合は、`\`(バックスラッシュ)を入力する。(日本語環境では、`¥`を使用する。)
 
 ### 基本文型
-- `MainCommand`_`SubCommand`_`--OptionFlag`_`引数`<br>
+- `MainCommand`\_`SubCommand`\_`--OptionFlag`\_`引数`<br>
 （`_`は半角スペース。`SubCommand`や`--OptionFlag`などは、ツールによって無い場合や、複数ある場合もある。）
 
 # よく使うコマンド/概念
