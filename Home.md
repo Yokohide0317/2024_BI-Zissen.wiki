@@ -1,1 +1,5 @@
-Welcome to the 2024_BI-Zissen wiki!
+# 流れ
+
+## 1. Linuxコマンド
+
+## 2. 
